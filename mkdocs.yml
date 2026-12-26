@@ -1,0 +1,84 @@
+
+site_name: Linux Ubuntu Server
+site_description: Guia didático de Linux Ubuntu Server para iniciantes e administradores
+site_author: Linux Ubuntu Server
+site_url: ""
+
+repo_name: linux-ubuntu-server
+edit_uri: ""
+
+theme:
+  name: material
+  language: pt-BR
+
+  palette:
+    - scheme: slate
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/weather-sunny
+        name: Alternar para tema claro
+
+    - scheme: default
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/weather-night
+        name: Alternar para tema escuro
+
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+  icon:
+    logo: material/linux
+
+plugins:
+  - search:
+      lang: pt
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Início: index.md
+  - Introdução:
+      - Conceitos básicos: introducao/conceitos.md
+      - Estrutura do Linux: introducao/estrutura-linux.md
+  - Comandos Linux:
+      - Visão geral: comandos/index.md
+      - Processos:
+          - ps: comandos/processos/ps.md
+          - renice: comandos/processos/renice.md
+          - top: comandos/processos/top.md
+          - kill: comandos/processos/kill.md
+      - Arquivos:
+          - cat: comandos/arquivos/cat.md
+      - Pacotes:
+          - apt: comandos/pacotes/apt.md
+  - Laboratórios:
+      - Exercícios: laboratorios/exercicios.md
+  - Sobre: sobre.md
+
+copyright: Copyright © 2026 - Linux Ubuntu Server

@@ -1,0 +1,15 @@
+
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Site gerado pelo MkDocs
+site/
+
+# VS Code
+.vscode/
+
+# Arquivos temporários
+*.tmp
+*.log
