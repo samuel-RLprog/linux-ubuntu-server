@@ -75,8 +75,14 @@ nav:
           - kill: comandos/processos/kill.md
       - Arquivos:
           - cat: comandos/arquivos/cat.md
+          - LESS: comandos/arquivos/less.md
       - Pacotes:
           - apt: comandos/pacotes/apt.md
+      - Gerenciamento de Pacotes:
+          - APT: comandos/pacotes/apt.md
+          - RPM: comandos/pacotes/rpm.md
+      - Redes:
+          - IP: comandos/rede/ip.md
   - Laboratórios:
       - Exercícios: laboratorios/exercicios.md
   - Sobre: sobre.md
