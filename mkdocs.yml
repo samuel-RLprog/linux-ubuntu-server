@@ -76,6 +76,8 @@ nav:
       - Arquivos:
           - cat: comandos/arquivos/cat.md
           - LESS: comandos/arquivos/less.md
+          - GREP: comandos/arquivos/grep.md
+          - FIND: comandos/arquivos/find.md
       - Pacotes:
           - apt: comandos/pacotes/apt.md
       - Gerenciamento de Pacotes:
@@ -83,6 +85,10 @@ nav:
           - RPM: comandos/pacotes/rpm.md
       - Redes:
           - IP: comandos/rede/ip.md
+      - Permissões:
+          - CHMOD: comandos/permissoes/chmod.md
+          - CHOWN: comandos/permissoes/chown.md
+          - UMASK: comandos/permissoes/umask.md
   - Laboratórios:
       - Exercícios: laboratorios/exercicios.md
   - Sobre: sobre.md
