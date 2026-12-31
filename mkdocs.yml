@@ -78,6 +78,7 @@ nav:
           - LESS: comandos/arquivos/less.md
           - GREP: comandos/arquivos/grep.md
           - FIND: comandos/arquivos/find.md
+          - MAN: comandos/arquivos/man.md
       - Pacotes:
           - apt: comandos/pacotes/apt.md
       - Gerenciamento de Pacotes:
